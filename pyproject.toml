@@ -1,0 +1,13 @@
+[project]
+name = "equistamp-sample"
+version = "0.1.0"
+description = "Agent permission-boundary eval built with Inspect"
+readme = "README.md"
+authors = [
+    { name = "Aldana", email = "aldanabrz@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "inspect-ai>=0.3.294",
+    "openai>=3.62.2",
+]
